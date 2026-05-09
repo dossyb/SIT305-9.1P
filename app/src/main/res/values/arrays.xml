@@ -1,0 +1,17 @@
+<resources>
+    <string-array name="advert_categories">
+        <item>@string/category_electronics</item>
+        <item>@string/category_pets</item>
+        <item>@string/category_wallets</item>
+        <item>@string/category_other</item>
+    </string-array>
+
+    <string-array name="advert_filter_categories">
+        <item>@string/all_categories</item>
+        <item>@string/category_electronics</item>
+        <item>@string/category_pets</item>
+        <item>@string/category_wallets</item>
+        <item>@string/category_other</item>
+    </string-array>
+</resources>
+
