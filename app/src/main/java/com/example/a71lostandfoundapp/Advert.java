@@ -18,6 +18,9 @@ public class Advert {
     private final String description;
     private final String dateTime;
     private final String location;
+    private final Double latitude;
+    private final Double longitude;
+    private final String placeId;
 
     @NonNull
     @ColumnInfo(defaultValue = "'Other'")
@@ -27,7 +30,20 @@ public class Advert {
     @ColumnInfo(defaultValue = "''")
     private final String imageUri;
 
-    public Advert(long id, String type, String name, String phone, String description, String dateTime, String location, @NonNull String category, @NonNull String imageUri) {
+    public Advert(
+            long id,
+            String type,
+            String name,
+            String phone,
+            String description,
+            String dateTime,
+            String location,
+            Double latitude,
+            Double longitude,
+            String placeId,
+            @NonNull String category,
+            @NonNull String imageUri
+    ) {
         this.id = id;
         this.type = type;
         this.name = name;
@@ -35,6 +51,9 @@ public class Advert {
         this.description = description;
         this.dateTime = dateTime;
         this.location = location;
+        this.latitude = latitude;
+        this.longitude = longitude;
+        this.placeId = placeId;
         this.category = category;
         this.imageUri = imageUri;
     }
@@ -65,6 +84,18 @@ public class Advert {
 
     public String getLocation() {
         return location;
+    }
+
+    public Double getLatitude() {
+        return latitude;
+    }
+
+    public Double getLongitude() {
+        return longitude;
+    }
+
+    public String getPlaceId() {
+        return placeId;
     }
 
     @NonNull

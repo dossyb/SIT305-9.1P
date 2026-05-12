@@ -129,10 +129,22 @@
             android:id="@+id/locationEditText"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="24dp"
+            android:layout_marginBottom="12dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:cursorVisible="false"
             android:inputType="textPostalAddress"
+            android:hint="@string/tap_to_pick_location"
             android:padding="12dp"
             android:background="@drawable/edit_text_background" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/currentLocationButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="@string/get_current_location"
+            app:backgroundTint="@android:color/holo_blue_dark" />
 
         <TextView
             android:layout_width="wrap_content"

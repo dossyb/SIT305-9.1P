@@ -23,8 +23,33 @@ public final class AdvertRepository {
         return advertDao;
     }
 
-    public static synchronized void addAdvert(String type, String name, String phone, String description, String dateTime, String location, String category, String imageUri) {
-        getAdvertDao().insert(new Advert(0L, type, name, phone, description, dateTime, location, category, imageUri));
+    public static synchronized void addAdvert(
+            String type,
+            String name,
+            String phone,
+            String description,
+            String dateTime,
+            String location,
+            Double latitude,
+            Double longitude,
+            String placeId,
+            String category,
+            String imageUri
+    ) {
+        getAdvertDao().insert(new Advert(
+                0L,
+                type,
+                name,
+                phone,
+                description,
+                dateTime,
+                location,
+                latitude,
+                longitude,
+                placeId,
+                category,
+                imageUri
+        ));
     }
 
     public static synchronized List<Advert> getAllAdverts() {

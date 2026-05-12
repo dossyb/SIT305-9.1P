@@ -12,6 +12,8 @@
     <string name="description">Description:</string>
     <string name="date">Date:</string>
     <string name="location">Location:</string>
+    <string name="tap_to_pick_location">Tap to search address</string>
+    <string name="get_current_location">Get Current Location</string>
     <string name="category">Category:</string>
     <string name="post_image">Image:</string>
     <string name="select_image">Upload Image</string>
@@ -30,6 +32,16 @@
     <string name="remove_advert">Remove</string>
     <string name="advert_not_found">Advert not found.</string>
     <string name="advert_removed">Advert removed.</string>
+    <string name="show_on_map">Show on Map</string>
+    <string name="map_radius_label">Search radius</string>
+    <string name="map_radius_value">Showing items within %1$d km</string>
+    <string name="map_you_are_here">You are here</string>
+    <string name="map_no_results_in_radius">No adverts found in this radius.</string>
+    <string name="location_permission_denied">Location permission denied.</string>
+    <string name="current_location_failed">Unable to determine current location.</string>
+    <string name="location_picker_failed">Could not select that place. Try again.</string>
+    <string name="maps_key_missing">Add MAPS_API_KEY in local.properties to use address search.</string>
+    <string name="lat_lng_fallback">Lat: %1$.5f, Lng: %2$.5f</string>
     <string name="detail_type_label">Post type</string>
     <string name="detail_name_label">Name</string>
     <string name="detail_date_label">Date</string>
